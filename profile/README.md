@@ -1,25 +1,28 @@
-<a href="https://touchmade.dev">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/touchmade/touchmade/raw/main/.github/readme/hero-dark.webp">
-    <img alt="Five Touchmade controls at work: a dial, a ticket that tears, a day ring, a savings jar and a seat map" src="https://github.com/touchmade/touchmade/raw/main/.github/readme/hero-light.webp">
-  </picture>
-</a>
+<p align="center">
+  <a href="https://touchmade.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/touchmade/.github/raw/main/profile/wordmark-dark.svg">
+      <img alt="Touchmade" width="260" src="https://github.com/touchmade/.github/raw/main/profile/wordmark-light.svg">
+    </picture>
+  </a>
+</p>
 
-# Touchmade
+<p align="center"><b>React Native components you copy into your app</b><br>371 free, open source components and screens for Expo</p>
 
-**React Native controls people remember. One command, and the file is yours.**
-
-More than 300 controls and whole app screens for iPhone, Android and web. Built with React and React Native, without a styling framework.
+<p align="center">
+  <a href="https://touchmade.dev">
+    <picture>
+      <source media="(max-width: 600px)" srcset="https://github.com/touchmade/.github/raw/main/profile/hero-phone.webp">
+      <img alt="Touchmade's controls on a dark stage: buttons that feel like liquid, jelly and a real key, a sign-in screen on a phone and a brand color dial that recolors all of them" src="https://github.com/touchmade/.github/raw/main/profile/hero.webp">
+    </picture>
+  </a>
+</p>
 
 ```bash
-npm install touchmade
-npx touchmade add day-ring
+npx touchmade init
+npx touchmade add button
 ```
 
-- **See them all:** [touchmade.dev/components](https://touchmade.dev/components)
-- **Make them your brand:** [touchmade.dev/design](https://touchmade.dev/design)
-- **Start here:** [touchmade.dev/getting-started](https://touchmade.dev/getting-started)
-- **Read the code:** [touchmade on GitHub](https://github.com/touchmade/touchmade), free under the MIT license
-- **Install it:** [touchmade on npm](https://www.npmjs.com/package/touchmade)
+Each component is one short file in your app, yours to change. The rest comes from the `touchmade` package. Works with Expo Go. MIT licensed.
 
-Something is missing or broken? [Open an issue](https://github.com/touchmade/touchmade/issues).
+<p align="center"><a href="https://touchmade.dev">touchmade.dev</a> · <a href="https://touchmade.dev/components">Components</a> · <a href="https://github.com/touchmade/touchmade">GitHub</a> · <a href="https://www.npmjs.com/package/touchmade">npm</a></p>
